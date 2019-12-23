@@ -4,7 +4,11 @@
 
 ### Bash
 
-Make sure bash completion is installed.
+#### Mac (via Homebrew)
+
+Make sure you have bash completion installed (with `brew install bash-completion`).
+
+`brew install git-machete` automatically installs bash completion files for `git machete`.
 
 #### Linux
 
@@ -15,35 +19,18 @@ Make sure bash completion is installed.
 sudo curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/completion/git-machete.completion.bash -o /etc/bash_completion.d/git-machete
 ```
 
-#### Mac (via Homebrew)
-
-1. Install with `brew install bash-completion`.
-2. After the installation, Brew displays the installation path. Make sure to place the completion script in the path (typically `/usr/local/etc/bash_completion.d/`).
-
-```shell
-sudo curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/completion/git-machete.completion.bash -o /usr/local/etc/bash_completion.d/git-machete
-```
-
-3. Add the following to your `~/.bash_profile`:
-
-```shell
-if [ -f $(brew --prefix)/etc/bash_completion ]; then
-    . $(brew --prefix)/etc/bash_completion
-fi
-```
-
-4. You can source your `~/.bash_profile` or launch a new terminal to utilize
-completion.
 
 ### Zsh
 
-Make sure you have [installed `oh-my-zsh`](https://ohmyz.sh/) on your computer. 
+#### Mac (via Homebrew)
 
-#### With oh-my-zsh shell
+`brew install git-machete` automatically installs zsh completion files for `git machete`.
+
+#### Linux: with [`oh-my-zsh`](https://ohmyz.sh/) shell
 
 ```shell
 $ mkdir -p ~/.oh-my-zsh/plugins/git-machete
-$ curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/completion/git-machete.completion.zsh -o ~/.oh-my-zsh/plugins/git-machete/git-machete.plugin.zsh
+$ curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/completion/git-machete.completion.zsh -o ~/.oh-my-zsh/custom/plugins/git-machete/git-machete.plugin.zsh
 ```
 
 Add `git-machete` to the plugins list in `~/.zshrc` to run autocompletion within the oh-my-zsh shell. In the following example, `...` represents other Zsh plugins you may have installed.
@@ -53,7 +40,7 @@ plugins=(... git-machete
 )
 ```
 
-#### Without oh-my-zsh shell
+#### Linux: without oh-my-zsh shell
 
 1. Place the completion script in your `/path/to/zsh/completion` (typically `~/.zsh/completion/`):
 
