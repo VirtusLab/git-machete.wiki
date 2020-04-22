@@ -29,7 +29,7 @@ sudo curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/comp
 #### Linux: with [`oh-my-zsh`](https://ohmyz.sh/) shell
 
 ```shell
-$ mkdir -p ~/.oh-my-zsh/plugins/git-machete
+$ mkdir -p ~/.oh-my-zsh/custom/plugins/git-machete
 $ curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/completion/git-machete.completion.zsh -o ~/.oh-my-zsh/custom/plugins/git-machete/git-machete.plugin.zsh
 ```
 
