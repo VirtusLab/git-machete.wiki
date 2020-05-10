@@ -24,9 +24,6 @@ sudo curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/comp
 
 #### Linux/Mac: with [oh-my-zsh](https://ohmyz.sh/) shell
 
-<<<<<<< Updated upstream
-#### Linux: with [`oh-my-zsh`](https://ohmyz.sh/) shell
-
 ```shell script
 $ mkdir -p ~/.oh-my-zsh/custom/plugins/git-machete/
 $ curl -L https://raw.githubusercontent.com/VirtusLab/git-machete/master/completion/git-machete.completion.zsh -o ~/.oh-my-zsh/custom/plugins/git-machete/git-machete.plugin.zsh
